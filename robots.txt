@@ -47,6 +47,14 @@ User-agent: ClaudeBot
 Disallow: /
 
 User-agent: Google-Extended
+Allow: /$
+Allow: /about/
+Allow: /portfolio.html
+Allow: /the-defector/
+Allow: /in-plain-sight/
+Allow: /endings/
+Allow: /blog$
+Allow: /blog/$
 Disallow: /
 
 User-agent: Applebot-Extended
