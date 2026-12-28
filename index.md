@@ -51,8 +51,6 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 </div>
 </div>
 
-<p class="contact-line"><a href="/contact">Contact me</a> to talk about your story.</p>
-
 <hr class="section-rule">
 
 ## Sample works
@@ -89,8 +87,8 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 ## On noticing things
 {: .portfolio-section-label}
 
-If you’re new to my writing, start with selections of vignettes from my daily blog: [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/).
+Start with these selections from my daily blog: [The defector](/the-defector/), [In plain sight](/in-plain-sight/), and [Endings](/endings/).
 
 <hr class="section-rule" style="margin-top: 3rem;">
 
-<p class="contact-line"><a href="/contact">Contact me</a> to start writing a story your audience will retell.</p>
+<p class="contact-line"><a href="/contact">Contact me</a> to talk about your story.</p>
