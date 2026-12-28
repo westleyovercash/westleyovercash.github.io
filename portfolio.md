@@ -5,6 +5,7 @@ permalink: /portfolio.html
 ---
 
 <h1>Portfolio</h1>
+<p>The stories I helped tell</p>
 <div class="portfolio-grid">
 <div class="portfolio-col">
 <h3>B2B and sales strategy</h3>
@@ -26,7 +27,6 @@ permalink: /portfolio.html
 <li><a href="/writing/stop-chasing-the-social-media-algorithm">Stop chasing the social media algorithm: 6 reasons newsletters offer more value</a></li>
 <li><a href="/writing/is-apple-still-a-technology-company">Is Apple still a technology company?</a></li>
 <li><a href="/writing/instagrams-teenage-temper-tantrum">Instagram's teenage temper tantrum</a></li>
-<li><a href="/writing/6-notable-czechs-who-influence-your-everyday-life">6 notable Czechs who influence your everyday life</a></li>
 <li><a href="/writing/are-you-ready-for-the-nft-tsunami">Are you ready for the NFT tsunami?</a></li>
 </ul>
 <h3>Travel and culture</h3>
@@ -35,6 +35,7 @@ permalink: /portfolio.html
 <li><a href="/writing/prague-doesnt-let-you-go">Prague doesn't let you go</a></li>
 <li><a href="/writing/mural-mania-begins">Mural mania begins</a></li>
 <li><a href="/writing/the-most-popular-travel-hack-was-always-just-an-illusion">The most popular travel "hack" was always just an illusion</a></li>
+<li><a href="/writing/6-notable-czechs-who-influence-your-everyday-life">6 notable Czechs who influence your everyday life</a></li>
 </ul>
 </div>
 <div class="portfolio-col">
