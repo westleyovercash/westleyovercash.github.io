@@ -5,7 +5,7 @@ permalink: /portfolio.html
 ---
 
 <h1>Portfolio</h1>
-<p>The stories I helped tell</p>
+<p>A sample of the stories I helped tell</p>
 <div class="portfolio-grid">
 <div class="portfolio-col">
 <h3>B2B and sales strategy</h3>
