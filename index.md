@@ -87,7 +87,7 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 ## On noticing things
 {: .portfolio-section-label}
 
-Start with these selections from my daily blog: [The defector](/the-defector/), [In plain sight](/in-plain-sight/), and [Endings](/endings/).
+New to my writing? Start with these selections from my daily blog: [The defector](/the-defector/), [In plain sight](/in-plain-sight/), and [Endings](/endings/).
 
 <hr class="section-rule" style="margin-top: 3rem;">
 
