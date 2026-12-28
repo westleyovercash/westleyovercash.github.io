@@ -10,6 +10,7 @@ layout: default
 .story p{font-size:.95rem;line-height:1.65;margin:0 0 1rem}
 .story p.pull{font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;line-height:1.45}
 .section-rule{border:0;border-top:1px solid #ddd;margin:0 0 2.5rem}
+.contact-line{font-family:"Playfair Display",Georgia,serif;font-size:1.5rem;line-height:1.4;margin:0 0 3.5rem}
 </style>
 
 <div class="hero-section" markdown="1">
@@ -50,6 +51,8 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 </div>
 </div>
 
+<p class="contact-line"><a href="/contact">Contact me</a> to talk about your story.</p>
+
 <hr class="section-rule">
 
 ## Sample works
@@ -86,30 +89,8 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 ## On noticing things
 {: .portfolio-section-label}
 
-If you’re new to my writing, start with [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/). Or head right into the most recent posts:
+If you’re new to my writing, start with selections of vignettes from my daily blog: [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/).
 
-<ul class="recent-posts">
-{% for post in site.posts limit:3 %}
-  <li>
-    <span class="post-arrow">→</span>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-  </li>
-{% endfor %}
-</ul>
+<hr class="section-rule" style="margin-top: 3rem;">
 
-<div class="newsletter-box" style="margin-top: 2rem; margin-bottom: 1.5rem;" markdown="1">
-
-I send occasional letters expanding on these vignettes. Leave your email to get your copy.
-
-<form action="https://buttondown.email/api/emails/embed-subscribe/westley" method="post" target="popupwindow">
-  <input type="email" name="email" placeholder="Enter your email" required>
-  
-  <label style="display: block; font-size: 0.85rem; margin-bottom: 1rem; color: #666;">
-    <input type="checkbox" name="gdpr" required style="width: auto; margin-right: 8px;">
-    I consent to these emails and can eject whenever I want.
-  </label>
-  
-  <input type="submit" value="Subscribe">
-</form>
-
-</div>
+<p class="contact-line"><a href="/contact">Contact me</a> to start writing a story your audience will retell.</p>
