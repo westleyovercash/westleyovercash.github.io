@@ -52,9 +52,12 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 
 <hr class="section-rule">
 
-With 200+ vignettes, my daily blog [On Noticing Things](/blog) shows you the kind of things I notice. And the small things your clients are noticing, too.
+## On noticing things
+{: .portfolio-section-label}
 
-If you’re new to my writing, let collections like [The defector](/the-defector/), [In plain sight](/in-plain-sight/), and [Endings](/endings/) guide you. Or head right into the most recent posts:
+I’ve written over 200 vignettes on my [daily blog](/blog). It’s one way I exercise the craft.
+
+If you’re new to my writing, start with [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/). Or head right into the most recent posts:
 
 <ul class="recent-posts">
 {% for post in site.posts limit:3 %}
