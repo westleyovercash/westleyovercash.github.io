@@ -80,7 +80,7 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 
 </div>
 
-[See the full portfolio →](/portfolio.html)
+[See portfolio samples→](/portfolio.html)
 
 <hr class="section-rule" style="margin-top: 3rem;">
 
