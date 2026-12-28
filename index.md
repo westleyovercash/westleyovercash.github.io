@@ -30,7 +30,7 @@ layout: default
 
 Every word earns its place. That’s when your pitch deck stops sounding like every other pitch deck. Your medical app’s benefits become instantly clear. How your fintech product works doesn’t require an explanation from AI.
 
-From mercurial entrepreneurs and bold startups to F500 brands, I turn their complex ideas into stories that want to be shared. I start by noticing the emotions that drive decisions and the small things that get overlooked. Then I shape a strategy and story around those details.
+From mercurial entrepreneurs and bold startups to F500 brands, I turn their complex ideas into stories that want to be shared. I start by noticing the emotions that drive decisions and the small things that get overlooked. I put it into practice every day on [my blog](/blog). Then I shape a strategy and story around those details.
 
 ## What does that look like?
 {: .portfolio-section-label}
@@ -51,41 +51,6 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 </div>
 
 <hr class="section-rule">
-
-## On noticing things
-{: .portfolio-section-label}
-
-I’ve written over 200 vignettes on my [daily blog](/blog). It’s one way I exercise the craft.
-
-If you’re new to my writing, start with [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/). Or head right into the most recent posts:
-
-<ul class="recent-posts">
-{% for post in site.posts limit:3 %}
-  <li>
-    <span class="post-arrow">→</span>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-  </li>
-{% endfor %}
-</ul>
-
-<div class="newsletter-box" style="margin-top: 2rem; margin-bottom: 1.5rem;" markdown="1">
-
-I send occasional letters expanding on these vignettes. Leave your email to get your copy.
-
-<form action="https://buttondown.email/api/emails/embed-subscribe/westley" method="post" target="popupwindow">
-  <input type="email" name="email" placeholder="Enter your email" required>
-  
-  <label style="display: block; font-size: 0.85rem; margin-bottom: 1rem; color: #666;">
-    <input type="checkbox" name="gdpr" required style="width: auto; margin-right: 8px;">
-    I consent to these emails and can eject whenever I want.
-  </label>
-  
-  <input type="submit" value="Subscribe">
-</form>
-
-</div>
-
-<hr style="margin: 0.5rem 0 2rem 0;">
 
 ## Sample works
 {: .portfolio-section-label}
@@ -115,3 +80,36 @@ I send occasional letters expanding on these vignettes. Leave your email to get 
 </div>
 
 [See the full portfolio →](/portfolio.html)
+
+<hr class="section-rule" style="margin-top: 3rem;">
+
+## On noticing things
+{: .portfolio-section-label}
+
+If you’re new to my writing, start with [The defector](/the-defector/), [In plain sight](/in-plain-sight/), or [Endings](/endings/). Or head right into the most recent posts:
+
+<ul class="recent-posts">
+{% for post in site.posts limit:3 %}
+  <li>
+    <span class="post-arrow">→</span>
+    <a href="{{ post.url }}">{{ post.title }}</a>
+  </li>
+{% endfor %}
+</ul>
+
+<div class="newsletter-box" style="margin-top: 2rem; margin-bottom: 1.5rem;" markdown="1">
+
+I send occasional letters expanding on these vignettes. Leave your email to get your copy.
+
+<form action="https://buttondown.email/api/emails/embed-subscribe/westley" method="post" target="popupwindow">
+  <input type="email" name="email" placeholder="Enter your email" required>
+  
+  <label style="display: block; font-size: 0.85rem; margin-bottom: 1rem; color: #666;">
+    <input type="checkbox" name="gdpr" required style="width: auto; margin-right: 8px;">
+    I consent to these emails and can eject whenever I want.
+  </label>
+  
+  <input type="submit" value="Subscribe">
+</form>
+
+</div>
