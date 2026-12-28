@@ -88,3 +88,27 @@ I send occasional letters expanding on these vignettes. Leave your email to get 
 {: .portfolio-section-label}
 
 <div class="portfolio-grid" markdown="1">
+
+<div class="portfolio-col" markdown="1">
+
+### Travel and culture
+* [Emirates A380 comes to Prague](/writing/emirates-a380-comes-to-prague)
+* [Prague doesn't let you go](/writing/prague-doesnt-let-you-go)
+* [Mural mania begins](/writing/mural-mania-begins)
+* [The most popular travel "hack" was always just an illusion](/writing/the-most-popular-travel-hack-was-always-just-an-illusion)
+* [6 notable Czechs who influence your everyday life](/writing/6-notable-czechs-who-influence-your-everyday-life)
+
+</div>
+
+<div class="portfolio-col" markdown="1">
+
+### Business and technology
+* [Is Apple still a technology company?](/writing/is-apple-still-a-technology-company)
+* [Instagram's teenage temper tantrum](/writing/instagrams-teenage-temper-tantrum)
+* [How the Hungry Hunters Eat](https://drive.google.com/file/d/1cUZmnPtmwgphKcDACKZzqotSgC8y35D9/view?usp=sharing)
+
+</div>
+
+</div>
+
+[See the full portfolio →](/portfolio.html)
