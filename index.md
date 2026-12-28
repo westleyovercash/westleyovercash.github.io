@@ -30,7 +30,7 @@ layout: default
 
 Every word earns its place. That’s when your pitch deck stops sounding like every other pitch deck. Your medical app’s benefits become instantly clear. How your fintech product works doesn’t require an explanation from AI.
 
-From mercurial entrepreneurs and bold startups to F500 brands, I turn their complex ideas into stories that want to be shared. I start by noticing the emotions that drive decisions and the small things that get overlooked. I put it into practice every day on [my blog](/blog). Then I shape a strategy and story around those details.
+From mercurial entrepreneurs and bold startups to F500 brands, I turn their complex ideas into stories that want to be shared. I start by noticing the emotions that drive decisions and the small things that get overlooked, something I practice daily on [my blog](/blog). Then I shape a strategy and story around those details.
 
 ## What does that look like?
 {: .portfolio-section-label}
