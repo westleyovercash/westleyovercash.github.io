@@ -1,25 +1,31 @@
 ---
 layout: default
-title: "Prague doesn’t let you go"
+title: "Prague doesn't let you go"
 permalink: /writing/prague-doesnt-let-you-go/
 ---
 
-# Prague doesn’t let you go
+# Prague doesn't let you go
 
-There’s a quote often attributed to Franz Kafka: “Prague doesn’t let you go… this dear little mother has claws.” Spend enough time here, and you understand what he meant. The city isn’t just beautiful—it’s magnetic, mysterious, and quietly alive in ways that get under your skin.
+*Originally published 7 February 2018*
 
-## A city of layers
+Seventeen years ago against a wintry white sky I stepped off a KLM flight at what was then named the Praha Letiště Ruzyně Airport. Curiosity had led me to Prague, to lift the tatters of the former iron curtain and explore backstage, as only a little over a decade prior to that communism in the Czech Republic had collapsed. My intention was to stay only a few months, but as Franz Kafka, the celebrated author, wrote: “Prague doesn’t let you go...This little mother has claws.” And so seventeen years later in appreciation and acceptance of the truthfulness of his sentiment, I reflect on seventeen of the random changes that I have witnessed here in the Czech Republic over the course of seventeen years.
 
-Prague’s beauty is immediate—the gothic spires, cobblestone streets, and pastel facades—but its real magic lies in the layers you only notice after you’ve lived here a while. The rhythm of trams clattering across the Vltava, the smell of rain on cobblestones, and the way the morning light catches the sandstone of Old Town Square. Each day feels familiar yet subtly different, like the city is revealing itself one corner at a time.
+* Entry of the Czech Republic into the European Union and the Schengen Zone
+* The country's first democratically elected President, Miloš Zeman, in 2013
+* Legalization of same-sex registered partnerships
+* Construction of one of the country’s first shopping malls, and all the others that followed
+* The construction of a new airport terminal and a renaming of the airport to Letiště Václava Havla
+* One of the most devastating floods to hit the region in centuries
+* Installation of fast cable Internet, which by 2013 was [ranked](https://www.akamai.com/us/en/multimedia/documents/secure/akamai-state-of-the-internet-report-q2-2013.pdf?WT.mc_id=soti_Q213) the world’s seventh fastest connection
+* Construction of the massive O2 Arena housing Europe’s second-largest ice hockey arena
+* Construction of Pendolino high speed train line which bisects the Czech Republic from west to east
+* English becoming a more widely used language in the capital city and more frequently taught in schools throughout the country.
+* Introduction of a smoking ban in enclosed public spaces like restaurants and bars
+* Creation of the first private rail and bus companies which increased comfort and convenience for passengers
+* Introduction of taxi and car services reservable through apps, as well as food and grocery delivery services
+* A society that has become more obese because of a shift from agriculture and factory work to sedentary office work and also as a result of increasing consumption of fast and processed foods.
+* The acquisition of Škoda Auto by Volkswagen, which helped elevate the reputation and global visibility of one of the country's most iconic brands
+* The expansion of two of Prague’s underground Metro lines
+* Implementation of 112 telephone number for emergency services (like 911 in the US or 999 in the UK) bridging the link between police, fire and ambulance and making accessible emergency services in English
 
-## The art of staying still
-
-In a world obsessed with movement, Prague teaches stillness. It invites you to linger over coffee, walk without a destination, and let stories unfold slowly. The pace here is deceptively calm, but beneath it is a deep current of creativity—writers, musicians, and thinkers who draw from the city’s centuries of contradictions.
-
-It’s a place where the absurd becomes ordinary: a jazz club in a 14th-century cellar, a Kafka museum across from a giant rotating statue of his head, or an underground art exhibit hidden behind a bakery.
-
-## The quiet pull
-
-People often say they’ll visit Prague once, just to see it. Yet many return. And some never leave. There’s something about this city that seeps into your routine—the weight of its history, the warmth of its architecture, the gentle defiance of its people. It’s a reminder that beauty doesn’t always have to shout.
-
-Kafka was right. Prague doesn’t let you go. It lingers, long after you’ve crossed the Charles Bridge for the last time.
+If you enjoyed this article, please share it via the following link: https://wessence.com/writing/prague-doesnt-let-you-go/
