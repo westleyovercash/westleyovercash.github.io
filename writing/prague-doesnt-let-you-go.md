@@ -27,5 +27,3 @@ Seventeen years ago against a wintry white sky I stepped off a KLM flight at wha
 * The acquisition of Škoda Auto by Volkswagen, which helped elevate the reputation and global visibility of one of the country's most iconic brands
 * The expansion of two of Prague’s underground Metro lines
 * Implementation of 112 telephone number for emergency services (like 911 in the US or 999 in the UK) bridging the link between police, fire and ambulance and making accessible emergency services in English
-
-If you enjoyed this article, please share it via the following link: https://wessence.com/writing/prague-doesnt-let-you-go/
