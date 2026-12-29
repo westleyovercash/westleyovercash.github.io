@@ -11,13 +11,13 @@ permalink: /writing/instagrams-teenage-temper-tantrum/
 Over the past several weeks, Instagram’s latest changes have wreaked havoc on users and advertisers. With the chatter and debate intensifying, I sat down to take a look at the historical context, examine how we got here and contemplate its future. What’s the deal with Instagram’s sudden teenage temper tantrum?
 {: style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;"}
 
-## **The birth of Instagram**
+<p style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;margin-top:2.5rem;"><strong>The birth of Instagram</strong></p>
 
 Instagram was launched in 2010 as a simple way to edit and share photographs. The first iPhone had been introduced just three years prior. Although some early-model smartphones had the ability to take photos, the quality for the most part wasn’t that great. Additionally, there was no universally loved platform for sharing images of quality. Enter Instagram, which sought to overcome those two obstacles.
 
 In fact, as a result of the enhanced editing capabilities and filters, the phrase “Instagram vs. reality” was coined because the images posted were a stark contrast from reality. The new social media darling started to gain traction to the tune of a million users in the first few months.
 
-## **The timeline of a child left unchecked**
+<p style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;margin-top:2.5rem;"><strong>The timeline of a child left unchecked</strong></p>
 
 By the time Instagram was only two years old it was acquired by Facebook for $1B. That’s when many folks in the industry began sounding alarm bells about the potential monstrosity that it could become, while others lauded the potential to monetize and grow it.
 
@@ -25,7 +25,7 @@ Over the years, with little resistance from its users, Instagram began to behave
 
 In 2018, Instagram’s user base had soared to a whopping 1B users and its revenues surpassed $6B. By the summer of 2020, it would introduce reels in an attempt to counter the growing popularity of its market rival, Tik Tok.
 
-## **Where we are now: the obnoxious teenage years**
+<p style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;margin-top:2.5rem;"><strong>Where we are now: the obnoxious teenage years</strong></p>
 
 Now, at the age of 12, Instagram is estimated to be worth $100B. It’s like the obnoxious high school sports star. It seems to be able to get by with what it wants to because it is popular, but how long will that popularity last?
 
@@ -35,7 +35,7 @@ And therein lies the rub: my preferred social media platform has always been Ins
 
 Even Kylie Jenner and Kim Kardashian, with their combined hundreds of millions of followers, posted a [plea](https://www.cnbc.com/2022/07/25/kylie-jenner-and-kim-kardashian-urge-instagram-to-stop-copying-tiktok.html) to “Make Instagram Instagram Again.”
 
-## **What it means for the future**
+<p style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;margin-top:2.5rem;"><strong>What it means for the future</strong></p>
 
 There is absolutely no doubt among my colleagues and industry experts that the trend toward everything video will continue to take center stage. There will continue to be a strong focus on reels and ways for users to even more simply and intuitively create and share video content.
 
