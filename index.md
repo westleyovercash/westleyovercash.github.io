@@ -47,7 +47,7 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 <div class="story">
 <h3>Are we having a baby?</h3>
 <p>A Czech health app startup needed help polishing their pitch deck for Palo Alto investors.</p>
-<p>I suggested shifting their intro story from a series of stats to the story of their customer: a woman hoping to become a mother. It showed investors why anyone in her situation would download their new app. The stats then showed how many people struggle in similar situations.</p>
+<p>I suggested shifting their intro story from a series of stats to the story of their customer: a woman hoping to become a mother. It showed investors why anyone in her situation would download their new app.</p>
 </div>
 </div>
 
