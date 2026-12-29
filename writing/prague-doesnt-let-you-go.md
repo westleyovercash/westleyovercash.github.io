@@ -11,7 +11,7 @@ permalink: /writing/prague-doesnt-let-you-go/
 Seventeen years ago against a wintry white sky I stepped off a KLM flight at what was then named the Praha Letiště Ruzyně Airport. Curiosity had led me to Prague, to lift the tatters of the former iron curtain and explore backstage, as only a little over a decade prior to that communism in the Czech Republic had collapsed. My intention was to stay only a few months, but as Franz Kafka, the celebrated author, wrote: “Prague doesn’t let you go...This little mother has claws.” And so seventeen years later in appreciation and acceptance of the truthfulness of his sentiment, I reflect on seventeen of the random changes that I have witnessed here in the Czech Republic over the course of seventeen years.
 
 * Entry of the Czech Republic into the European Union and the Schengen Zone
-* The country's first democratically elected President, Miloš Zeman, in 2013
+* The country's first directly elected President, Miloš Zeman, in 2013
 * Legalization of same-sex registered partnerships
 * Construction of one of the country’s first shopping malls, and all the others that followed
 * The construction of a new airport terminal and a renaming of the airport to Letiště Václava Havla
