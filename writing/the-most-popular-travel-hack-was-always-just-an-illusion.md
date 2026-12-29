@@ -1,29 +1,27 @@
 ---
 layout: default
-title: "The most popular travel 'hack' was always just an illusion"
+title: "The most popular travel “hack” was always just an illusion"
 permalink: /writing/the-most-popular-travel-hack-was-always-just-an-illusion/
 ---
 
-# The most popular travel 'hack' was always just an illusion
+# The most popular travel “hack” was always just an illusion
 
-Every few years, a new travel “hack” circulates online promising to save you hundreds on airfare. The forums light up, the TikToks roll out, and the headlines proclaim that this one trick will change the way you travel forever. But in reality, most of these so-called hacks are little more than illusions—temporary loopholes that vanish as quickly as they appear.
+*Originally published 20 February 2016*
 
-## The myth of the hidden city
+I despise the word "hack," especially when associated with the word travel. Like the buzzword innovation, hack has become one of the most overused and misused, clickbait-y words on the Interweb.
 
-One of the most famous examples is “hidden city ticketing,” a method where travelers book a flight with a layover in their intended destination and skip the final leg. For a while, it worked—airlines’ pricing algorithms weren’t built to handle passengers intentionally abandoning routes. But as carriers caught on, they began canceling return tickets, revoking loyalty miles, and even pursuing legal action.
+> *Hack: to gain unauthorized access*
 
-The same cycle repeats with every viral travel trick. Whether it’s clearing cookies to find lower fares, buying tickets at midnight, or using obscure VPN settings, the promise of beating the system always fades once the system catches up.
+One well-known travel “hack” in particular relies on a process of obtaining airline, hotel and travel brand reward points through the use of credit cards. Open a new card and automatically receive tens of thousands of reward points. Charge up the card. Pay it off. Receive more points. Open another card, charge it up. Transfer balances around. Receive more points. Repeat. Nowadays, those travel “hackers” who have bought into this illusion through use of their credit cards are being exposed to a harsh reality of less generous reward travel.
 
-## Why the illusion persists
+The reason: The travel industry’s retooling over the years of their reward programs to benefit only those travelers who actually spend the most cold hard cash. As Grant Martin recently wrote in an [article for Skift](http://skift.com/2016/02/02/why-2016-will-be-a-terrible-year-for-earning-frequent-flyer-miles/): “The world of airline loyalty programs is contracting this year, making it harder for travelers to both earn and spend their frequent flyer miles.”
 
-Travel hacks endure because they tap into a powerful psychological desire: the feeling that we’ve outsmarted a faceless corporation. In a world of dynamic pricing, endless fees, and shrinking legroom, who doesn’t want to believe there’s still a secret door to fairness?
+Like a dotcom bubble past its due date to burst, this year alone has seen several more airlines adjusting their reward programs away from a ridiculously unsustainable model with the rest of the industry likely to follow in the immediate future. Most airlines now factor in the hard currency price paid for a ticket as opposed to doling out rewards simply based on miles flown. Additionally, the bar for reward seats, for class of service upgrades and for reaching a higher tier status enabling complimentary perks like lounge access is being set much higher. In essence, the points are being devalued in a way that stings the consumer on both ends, making those reward points earned through credit card transactions much less valuable as industry giants work to quash the hacking illusion by bringing perception and reality much closer into alignment.
 
-But here’s the truth—airlines and booking engines are not static entities. They’re adaptive, data-driven ecosystems designed to close loopholes faster than travelers can find them. What works once rarely works twice.
+Over a decade ago Joe Brancatelli wrote a straightforward [article](http://joe.biztravelife.com/02/103102.htm) about reward points and loyalty programs in which he categorized them as more marketing scheme than anything having to do with loyalty. He also reminded us that there is no free lunch. But as I said in the beginning, these “hacks” were always just an illusion, an illusion that is vanishing rapidly as airlines and travel brands race to weed out those who do not significantly contribute to the bottom line — otherwise known as those who gained “unauthorized access.”
 
-## The real advantage: strategy, not shortcuts
+**PLEASE HELP ME IN MY QUEST TO HELP TRAVELERS ENJOY MEANINGFUL EXPERIENCES BY SHARING MY CONTENT**.
 
-The best travelers aren’t hackers; they’re strategists. They understand timing, value, and flexibility. They use points wisely, track fare trends, and know when convenience outweighs cost. It’s not about tricking the system—it’s about understanding it.
+Link to this story: https://wessence.com/writing/the-most-popular-travel-hack-was-always-just-an-illusion/
 
-Travel, at its core, isn’t a game of code-breaking. It’s a series of trade-offs shaped by priorities: time, comfort, and experience. When you accept that, you stop chasing illusions and start traveling smarter.
-
-In the end, the greatest travel hack was never about loopholes—it was about clarity.
+Join my community of over 2.500 travel and lifestyle aficionados on [Instagram](https://www.instagram.com/wessencecom/).
