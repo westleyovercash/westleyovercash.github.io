@@ -31,7 +31,7 @@ permalink: /portfolio.html
 </ul>
 <h3>Travel and culture</h3>
 <ul>
-<li><a href="/writing/emirates-a380-comes-to-prague">Emirates A380 comes to Prague</a></li>
+<li><a href="/writing/emirates-begins-a380-service-between-prague-and-dubai.md">Emirates begins A380 service between Prague and Dubai</a></li>
 <li><a href="/writing/prague-doesnt-let-you-go">Prague doesn't let you go</a></li>
 <li><a href="/writing/mural-mania-begins">Mural mania begins</a></li>
 <li><a href="/writing/the-most-popular-travel-hack-was-always-just-an-illusion">The most popular travel "hack" was always just an illusion</a></li>
