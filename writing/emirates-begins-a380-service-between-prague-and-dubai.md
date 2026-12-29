@@ -40,6 +40,5 @@ Departs daily from Prague Terminal 1 at 15.55 and arrives Dubai Terminal 3 at 23
 
 Departs daily from Dubai Terminal 3 at 09.05 and arrives Prague Terminal 1 at 13.30 and takes a little over six hours.
 
-If you enjoyed this article, please share it via the following link: https://wessence.com/writing/emirates-begins-a380-service-between-prague-and-dubai/
 
 <p style="text-align:center;margin-top:3rem;">In cooperation with Emirates</p>
