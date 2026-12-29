@@ -8,10 +8,10 @@ permalink: /writing/are-you-ready-for-the-nft-tsunami/
 
 *Originally published 17 July 2021*
 
-And we’re off to the races, folks! Recently, Binance introduced [Binance NFT](https://www.binance.com/en/blog/421499824684902149/Meet-the-Artists-and-Creators-Behind-the-Binance-NFT-Marketplace-100-Creators-Revealed), a marketplace for NFTs and digital collectibles. As a part of this initiative, it launched the “100 Creators“ program to spotlight local talent from around the world.
+And we’re off to the races, folks! Recently, Binance introduced Binance NFT, a marketplace for NFTs and digital collectibles. As a part of this initiative, it launched the “100 Creators“ program to spotlight local talent from around the world.
 {: style="font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;line-height:1.4;"}
 
-Yet on that very same day, Michael Winkelmann, the American digital artist known as Beeple, introduced the cleverly named [WENEW](https://we.new/) platform with the aim of becoming the “premier curator and provisioner of iconic moments.” WENEW is auctioning off historic and iconic moments across categories like sports, politics, history and fashion. The first auction, featuring NFTs as well as tangibles from tennis legend Andy Murray, generated over a quarter a million dollars in sales.
+Yet on that very same day, Michael Winkelmann, the American digital artist known as Beeple, introduced the cleverly named WENEW platform with the aim of becoming the “premier curator and provisioner of iconic moments.” WENEW is auctioning off historic and iconic moments across categories like sports, politics, history and fashion. The first auction, featuring NFTs as well as tangibles from tennis legend Andy Murray, generated over a quarter a million dollars in sales.
 
 Even the Israeli parliament has jumped on the bandwagon. It will become the first to lend the elected president the oath of office declaration in the form of an NFT. The country’s new president is set to receive the digital version of the [original oath](https://apnews.com/article/middle-east-israel-technology-317d5b4c4fe3574bfc0719868f1abe48) signed by his father.
 
