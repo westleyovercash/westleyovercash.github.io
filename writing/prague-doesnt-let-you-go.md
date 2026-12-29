@@ -16,7 +16,7 @@ Seventeen years ago against a wintry white sky I stepped off a KLM flight at wha
 * Construction of one of the country’s first shopping malls, and all the others that followed
 * The construction of a new airport terminal and a renaming of the airport to Letiště Václava Havla
 * One of the most devastating floods to hit the region in centuries
-* Installation of fast cable Internet, which by 2013 was [ranked](https://www.akamai.com/us/en/multimedia/documents/secure/akamai-state-of-the-internet-report-q2-2013.pdf?WT.mc_id=soti_Q213) the world’s seventh fastest connection
+* Installation of fast cable Internet, which by 2013 was ranked the world’s seventh fastest connection
 * Construction of the massive O2 Arena housing Europe’s second-largest ice hockey arena
 * Construction of Pendolino high speed train line which bisects the Czech Republic from west to east
 * English becoming a more widely used language in the capital city and more frequently taught in schools throughout the country.
