@@ -39,7 +39,7 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 <div class="stories">
 <div class="story">
 <h3>No stopovers</h3>
-<p>A Swiss fintech needed help showing how their product transfers euros within seconds, without requiring dollar conversions. Some customers weren’t familiar with the technology, while others were wary of it.</p>
+<p>A Swiss fintech needed help showing how their product transfers euros within seconds, without requiring dollar conversions. Some customers weren’t familiar with the technology, while others were wary of its newness.</p>
 <p>I created a conversation starter:</p>
 <p class="pull">“A treasury manager flying from Frankfurt to Dubai doesn’t make a stopover in New York. Neither should the euros they manage.”</p>
 <p>I went on to create brand guidelines and ghostwrite content for their social media and blog.</p>
