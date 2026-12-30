@@ -19,7 +19,8 @@ I’m Westley Overcash, an experienced comms strategist and ghostwriter. From gr
 
 My words have been tested with CEOs of the banks sitting in your Apple Wallet. They convinced the reclusive inventor of the world’s most famous toy to endorse a client. They made the grumpy founder of a regulated fintech company admit, “I love it!” And they got a pop star to divulge his secret for the best scrambled eggs.
 
-And if you sense that your audience is tired of [digital aspartame](/2026/01/26/it-was-all-predictable.html), we’ve already got something in common. Digital aspartame is a term I coined about AI making all our words sound the same. You read it, can't remember it, and are left with an unpleasant aftertaste. 
+And if you sense that your audience is tired of [digital aspartame](/2026/01/26/it-was-all-predictable.html), we’ve already got something in common. Digital aspartame is a term I coined about AI making all our words sound the same. You read it, can’t remember it, and are left with its unpleasant aftertaste.
+{: #digital-aspartame}
 
 See for yourself what else we have in common. Here’s my [portfolio](/portfolio.html), my most-days blog called [On Noticing Things](/blog), and the obligatory [LinkedIn](https://www.linkedin.com/in/westleyovercash/).
 
