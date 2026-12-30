@@ -5,7 +5,8 @@ permalink: /portfolio.html
 ---
 
 <h1>Portfolio</h1>
-<p>A sample of the stories I helped tell</p>
+<p>A sample of the stories I helped tell.</p>
+<p><em>*Free from <a href="/about/#digital-aspartame">digital aspartame</a>.</em></p>
 <div class="portfolio-grid">
 <div class="portfolio-col">
 <h3>B2B and sales strategy</h3>
