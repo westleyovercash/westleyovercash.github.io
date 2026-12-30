@@ -5,7 +5,7 @@ title: Contact
 
 # Contact
 
-I can help you write a story your audience retells.
+What story do you need to retell?
 
 A sentence or two about your project is plenty to get started. If you're an agency or editor on a deadline, put that in the subject line.
 
