@@ -9,7 +9,7 @@ permalink: /about/
 </div>
 </div>
 
-Most folks come to me because they think they don’t know how. They want to write a book or they need to assemble a pitch deck. Or maybe it’s a social media campaign. Inside their heads they force out words that sound rigid and robotic.
+Most folks come to me because they think they don’t know how. They want to write a book or they need to assemble a pitch deck. Or maybe they're starting a [newsletter](https://wessence.com/writing/stop-chasing-the-social-media-algorithm/). Inside their heads they force out words that sound rigid and robotic.
 
 And then a boss or a deadline tempts them to surrender it all to AI.
 
