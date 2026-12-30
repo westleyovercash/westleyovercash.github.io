@@ -5,7 +5,7 @@ title: Contact
 
 # Contact
 
-What story do you need to retell?
+What story do you need to tell?
 
 A sentence or two about your project is plenty to get started. If you're an agency or editor on a deadline, put that in the subject line.
 
