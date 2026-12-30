@@ -65,6 +65,6 @@ Most days I start with writing a short vignette, which I post to my blog called 
 ## Hire me
 {: .portfolio-section-label}
 
-I ghostwrite books, articles and social media for founders and executives. I can help your company find its brand voice.
+I ghostwrite books, articles, and social media for founders and executives. I can help your company find its brand voice.
 
 <p class="contact-line"><a href="/contact">Contact me</a> to talk about the story you need to tell.</p>
