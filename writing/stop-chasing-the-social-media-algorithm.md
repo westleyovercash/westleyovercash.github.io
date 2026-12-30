@@ -15,7 +15,7 @@ When a unique piece of content starts a trend it skyrockets to the top of the my
 
 > *“Organic social media growth today can be like catching lightning in a bottle.”*
 
-If that’s not exhausinting enough, just look at the drastic policy changes on X (Twitter) and the potential changes affecting the availability of TikTok in the USA. It’s all a bit slippery: one small misstep and an account can be restricted or banned entirely. Then there are privacy issues to consider. With an increasing push by Apple to protect privacy since iOS14, the signals effectiveness is less reliable. Even the most accurate crystal ball can’t predict what will happen after each new update.
+If that’s not exhausting enough, just look at the drastic policy changes on X (Twitter) and the potential changes affecting the availability of TikTok in the USA. It’s all a bit slippery: one small misstep and an account can be restricted or banned entirely. Then there are privacy issues to consider. With an increasing push by Apple to protect privacy since iOS14, the signals effectiveness is less reliable. Even the most accurate crystal ball can’t predict what will happen after each new update.
 
 Then there are all of the aspects of content creation, curation, and housekeeping to consider. In addition to fresh content, social feeds require continuous interaction, nurturing, and monitoring. And that effort often requires involvement from additional stakeholders and participants—like brand ambassadors and even executive officers. At any moment what may seem like a positive thread can go sideways and linger like an unwanted guest. These fires almost always happen on a weekend or holiday when no one is around to put them out.
 
