@@ -75,7 +75,7 @@ permalink: /portfolio.html
 <li><em>Avant-Guide Travel Book Series</em>: Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto (Editor and Contributor)</li>
 <li><em>Park Life: The Kampa Park Cookbook</em> (Assistant Editor)</li>
 <li><em>The Big Book about Bitcoin and Cryptocurrencies: Financial Literacy for Everyone</em> (Translator and Editor)</li>
-<li><em>Slingshot: Re-Imagine Your Business, Re-Imagine Your Life</em> (Editor and Contributor)</li>
+<li><em>Slingshot: Re-Imagine Your Business, Re-Imagine Your Life</em> (Editor)</li>
 </ul>
 <h3>Newsletters (client)</h3>
 <ul>
