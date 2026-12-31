@@ -4,11 +4,28 @@ title: Portfolio
 permalink: /portfolio.html
 ---
 
+<style>
+.portfolio-grid{row-gap:0}
+@media (min-width:769px){
+.portfolio-grid{grid-template-rows:auto 1fr}
+.portfolio-left{grid-column:1;grid-row:1 / 3}
+.portfolio-blog{grid-column:2;grid-row:1}
+.portfolio-right{grid-column:2;grid-row:2}
+}
+</style>
+
 <h1>Portfolio</h1>
 <p>A sample of the stories I helped tell.<br/>
 <em>*Free from <a href="/about/#digital-aspartame">digital aspartame</a>.</em></p>
 <div class="portfolio-grid">
-<div class="portfolio-col">
+<div class="portfolio-col portfolio-blog">
+<h3>Blog</h3>
+<ul>
+<li><em><a href="/blog">On Noticing Things</a></em><br/>
+200+ vignettes from an American in Prague. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
+</ul>
+</div>
+<div class="portfolio-col portfolio-left">
 <h3>B2B and sales strategy</h3>
 <ul>
 <li><a href="https://drive.google.com/file/d/18PKTIIWaPK8QsfZXt_Gr_AQt0TJ7VPsF/view?usp=sharing">€35M and Beyond: Maintaining Stellar Sales Growth</a></li>
@@ -39,12 +56,13 @@ permalink: /portfolio.html
 <li><a href="/writing/6-notable-czechs-who-influence-your-everyday-life">6 notable Czechs who influence your everyday life</a></li>
 </ul>
 </div>
-<div class="portfolio-col">
+<div class="portfolio-col portfolio-right">
 <h3>Books</h3>
 <ul>
+<li><em>Avant-Guide Travel Book Series</em> (Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto - Editor and Contributor)</li>
+<li><em>Park Life: The Kampa Park Cookbook</em> (Assistant Editor)</li>
 <li><em>The Big Book about Bitcoin and Cryptocurrencies: Financial Literacy for Everyone</em> (Translator and Editor)</li>
 <li><em>Slingshot: Re-Imagine Your Business, Re-Imagine Your Life</em> (Editor and Contributor)</li>
-<li><em>Avant-Guide Travel Book Series</em> (Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto - Editor and Contributor)</li>
 </ul>
 <h3>Newsletters (client)</h3>
 <ul>
