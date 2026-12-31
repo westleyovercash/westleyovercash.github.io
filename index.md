@@ -56,7 +56,7 @@ From mercurial entrepreneurs and bold startups to F500 brands, I turn their comp
 ## Writing samples
 {: .portfolio-section-label}
 
-You can see a selection of curated works, many from before the time when word-prediction machines littered the internet, on my [portfolio of select works](/portfolio.html).
+You can see a selection of curated works—many from before the time when word-prediction machines littered the internet—on my [portfolio of select works](/portfolio.html).
 
 Most days I start with writing a short vignette, which I post to my blog called [On Noticing Things](/blog). Based on real-life experiences, the vignettes range from [life in Prague](/2026/12/08/slow-drip.html) to [travel mishaps](/2026/02/24/head-first.html) and even [murder](/2026/03/13/in-cold-blood.html). 
 
