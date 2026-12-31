@@ -5,12 +5,13 @@ permalink: /portfolio.html
 ---
 
 <style>
-.portfolio-grid{row-gap:0}
-@media (min-width:769px){
-.portfolio-grid{grid-template-rows:auto 1fr}
-.portfolio-left{grid-column:1;grid-row:1 / 3}
-.portfolio-blog{grid-column:2;grid-row:1}
-.portfolio-right{grid-column:2;grid-row:2}
+@media (max-width:768px){
+.portfolio-grid{display:flex;flex-direction:column;gap:0}
+.portfolio-col{display:contents}
+.p-press{order:1}
+.p-blog{order:2}
+.p-left{order:3}
+.p-right{order:4}
 }
 </style>
 
@@ -18,21 +19,17 @@ permalink: /portfolio.html
 <p>A sample of the stories I helped tell.<br/>
 <em>*Free from <a href="/about/#digital-aspartame">digital aspartame</a>.</em></p>
 <div class="portfolio-grid">
-<div class="portfolio-col portfolio-blog">
-<h3>Blog</h3>
-<ul>
-<li><em><a href="/blog">On Noticing Things</a></em><br/>
-200+ vignettes from an American with over two decades in Prague. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
-</ul>
+<div class="portfolio-col">
+<div class="p-press">
 <h3>Press and podcast</h3>
 <ul>
 <li>Quoted in <a href="https://www.nytimes.com/2005/11/14/business/after-storm-sales-of-new-orleans-guides-decline.html"><em>The New York Times</em></a> on what Hurricane Katrina cost travel guides, 2005</li>
 <li>Quoted in <a href="https://www.mam.cz/novinky/2022-02/s-rekvalifikaci-pro-digitalni-a-kreativni-pozice-pomuze-nova-platforma-sofistance/"><em>Marketing &amp; Media</em></a> on the shortage of digital experts, 2022 (in Czech)</li>
-<li>In 2022—before I coined the term <a href="/about/#digital-aspartame">digital aspartame</a>—I asked creative director Jan Říha, who will be the designers of the future: humans or AI? (41 seconds)<br/>
-<audio controls preload="none" style="width:100%;margin-top:0.75rem" src="/assets/westley-overcash-podcaster-before-digital-aspartame-clip.mp3"></audio></li>
+<li>Will humans or bots be the designers of the future? A question I asked creative director Jan Říha in 2022. (41 seconds)<br/>
+<audio controls preload="metadata" style="width:100%;margin-top:0.75rem" src="/assets/westley-overcash-podcaster-before-digital-aspartame-clip.mp3"></audio></li>
 </ul>
 </div>
-<div class="portfolio-col portfolio-left">
+<div class="p-left">
 <h3>B2B and sales strategy</h3>
 <ul>
 <li><a href="https://drive.google.com/file/d/18PKTIIWaPK8QsfZXt_Gr_AQt0TJ7VPsF/view?usp=sharing">€35M and Beyond: Maintaining Stellar Sales Growth</a></li>
@@ -63,7 +60,16 @@ permalink: /portfolio.html
 <li><a href="/writing/6-notable-czechs-who-influence-your-everyday-life">6 notable Czechs who influence your everyday life</a></li>
 </ul>
 </div>
-<div class="portfolio-col portfolio-right">
+</div>
+<div class="portfolio-col">
+<div class="p-blog">
+<h3>Blog</h3>
+<ul>
+<li><em><a href="/blog">On Noticing Things</a></em><br/>
+200+ vignettes from an American with over two decades in Prague. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
+</ul>
+</div>
+<div class="p-right">
 <h3>Books</h3>
 <ul>
 <li><em>Avant-Guide Travel Book Series</em>: Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto (Editor and Contributor)</li>
@@ -92,6 +98,7 @@ permalink: /portfolio.html
 <li><a href="https://drive.google.com/file/d/1ALvVlaKHFnMSGHF-L7BAi654ye60iO6t/view?usp=sharing">No more Happy Meals</a></li>
 <li><a href="https://drive.google.com/file/d/1yPQqDH-upSxqr6QobgBy4rbpHV5kG55D/view?usp=sharing">Stop interrupting</a></li>
 </ul>
+</div>
 </div>
 </div>
 <p><a href="/">← Back to Home</a></p>
