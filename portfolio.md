@@ -24,6 +24,13 @@ permalink: /portfolio.html
 <li><em><a href="/blog">On Noticing Things</a></em><br/>
 200+ vignettes from an American with over two decades in Prague. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
 </ul>
+<h3>Press and podcast</h3>
+<ul>
+<li>Quoted in <a href="https://www.nytimes.com/2005/11/14/business/after-storm-sales-of-new-orleans-guides-decline.html"><em>The New York Times</em></a> on what Hurricane Katrina cost travel guides, 2005</li>
+<li>Quoted in <a href="https://www.mam.cz/novinky/2022-02/s-rekvalifikaci-pro-digitalni-a-kreativni-pozice-pomuze-nova-platforma-sofistance/"><em>Marketing &amp; Media</em></a> on the shortage of digital experts, 2022 (in Czech)</li>
+<li>Before I had a name for <a href="/about/#digital-aspartame">digital aspartame</a>I asked creative director Jan Říha in 2022, who will be the designers of the future—humans or AI? (41 seconds)<br/>
+<audio controls preload="none" style="width:100%;margin-top:0.75rem" src="/assets/podcast-clip-ai-or-humans.mp3"></audio></li>
+</ul>
 </div>
 <div class="portfolio-col portfolio-left">
 <h3>B2B and sales strategy</h3>
@@ -59,8 +66,7 @@ permalink: /portfolio.html
 <div class="portfolio-col portfolio-right">
 <h3>Books</h3>
 <ul>
-<li><em>Avant-Guide Travel Book Series</em>: Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto (Editor and Contributor)<br/>
-Quoted as spokesman in <a href="https://www.nytimes.com/2005/11/14/business/after-storm-sales-of-new-orleans-guides-decline.html">The New York Times</a>, 2005</li>
+<li><em>Avant-Guide Travel Book Series</em>: Chicago, London, Miami, New Orleans, New York City, Paris, Prague, San Francisco, Toronto (Editor and Contributor)</li>
 <li><em>Park Life: The Kampa Park Cookbook</em> (Assistant Editor)</li>
 <li><em>The Big Book about Bitcoin and Cryptocurrencies: Financial Literacy for Everyone</em> (Translator and Editor)</li>
 <li><em>Slingshot: Re-Imagine Your Business, Re-Imagine Your Life</em> (Editor and Contributor)</li>
