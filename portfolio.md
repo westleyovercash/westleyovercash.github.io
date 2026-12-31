@@ -24,7 +24,7 @@ permalink: /portfolio.html
 <h3>Press and podcast</h3>
 <ul>
 <li>Quoted in <a href="https://www.nytimes.com/2005/11/14/business/after-storm-sales-of-new-orleans-guides-decline.html"><em>The New York Times</em></a> on what Hurricane Katrina cost travel guides, 2005</li>
-<li>Quoted in <a href="https://www.mam.cz/novinky/2022-02/s-rekvalifikaci-pro-digitalni-a-kreativni-pozice-pomuze-nova-platforma-sofistance/"><em>Marketing &amp; Media</em></a> on the shortage of digital experts, 2022 (in Czech)</li>
+<li>Quoted in <a href="https://www.mam.cz/novinky/2022-02/s-rekvalifikaci-pro-digitalni-a-kreativni-pozice-pomuze-nova-platforma-sofistance/"><em>Marketing &amp; Media</em></a> on the shortage of digital creatives, 2022 (in Czech)</li>
 <li>Will humans or bots be the designers of the future? A question I asked creative director Jan Říha in 2022. (41 seconds)<br/>
 <audio controls preload="metadata" style="width:100%;margin-top:0.75rem" src="/assets/westley-overcash-podcaster-before-digital-aspartame-clip.mp3"></audio></li>
 </ul>
