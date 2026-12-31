@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About
+description: "Westley Overcash is a comms strategist and ghostwriter in Prague. He coined the term digital aspartame referring to AI making all our words sound the same. You read it, can’t remember it, and are left with its unpleasant aftertaste."
 permalink: /about/
 ---
 <div class="hero-section" markdown="1">
