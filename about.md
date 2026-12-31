@@ -19,10 +19,10 @@ I’m Westley Overcash, a comms strategist and ghostwriter. From growing up in t
 
 My words have been tested with CEOs of the banks sitting in your Apple Wallet. They convinced the reclusive inventor of the world’s most famous toy to endorse a client. They made the grumpy founder of a regulated fintech company admit, “I love it!” And they got a pop star to divulge his secret for the best scrambled eggs.
 
-And if you sense that your audience is tired of [digital aspartame](/2026/01/26/it-was-all-predictable.html), we’ve already got something in common. Digital aspartame is a term I coined about AI making all our words sound the same. You read it, can’t remember it, and are left with its unpleasant aftertaste.
+And if you sense that your audience is tired of [digital aspartame](/2026/01/26/it-was-all-predictable.html), we’ve already got something in common. Digital aspartame is a term I coined about AI making all our words sound the same. You read it, can’t remember it, and are left with its unpleasant aftertaste. Both are artificial. 
 {: #digital-aspartame style="scroll-margin-top: 8rem;"}
 
-See for yourself what else we have in common. Here’s my [portfolio](/portfolio.html), my most-days blog called [On Noticing Things](/blog), and the obligatory [LinkedIn](https://www.linkedin.com/in/westleyovercash/).
+See for yourself what else we have in common. Here’s my [portfolio](/portfolio.html), my most-days blog called [On Noticing Things](/blog), and the obligatory [LinkedIn](https://www.linkedin.com/in/westleyovercash/). I've also curated a community of fellow curiosity seekers on [Instagram](https://www.instagram.com/wessencecom/). 
 
 I work from my home base in Prague. If you’re on the other side of the globe, I have an alarm clock and coffee.
 
