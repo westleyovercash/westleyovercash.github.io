@@ -66,7 +66,7 @@ permalink: /portfolio.html
 <h3>Blog</h3>
 <ul>
 <li><em><a href="/blog">On Noticing Things</a></em><br/>
-200+ vignettes from an American with over two decades in Prague. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
+200+ vignettes from an American with over two decades in the Czech Republic. Start with <a href="/the-defector/">The defector</a>, <a href="/in-plain-sight/">In plain sight</a>, or <a href="/endings/">Endings</a>.</li>
 </ul>
 </div>
 <div class="p-right">
