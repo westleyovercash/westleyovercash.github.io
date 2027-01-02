@@ -25,7 +25,7 @@ permalink: /portfolio.html
 <ul>
 <li>Quoted in <a href="https://www.nytimes.com/2005/11/14/business/after-storm-sales-of-new-orleans-guides-decline.html"><em>The New York Times</em></a> about the future of travel guide books, 2005</li>
 <li>Quoted in <a href="https://www.mam.cz/novinky/2022-02/s-rekvalifikaci-pro-digitalni-a-kreativni-pozice-pomuze-nova-platforma-sofistance/"><em>Marketing &amp; Media</em></a> on the shortage of digital creatives, 2022 (in Czech)</li>
-<li>Podcast host: in the future, will designers be humans or bots? A question I asked creative director Jan Říha, 2022. (41 seconds)<br/>
+<li>Podcast: in the future, will designers be humans or bots? A question I asked creative director Jan Říha, 2022.<br/>
 <audio controls preload="metadata" style="width:100%;margin-top:0.75rem" src="/assets/westley-overcash-podcaster-before-digital-aspartame-clip.mp3"></audio></li>
 </ul>
 </div>
